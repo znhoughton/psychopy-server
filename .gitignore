@@ -1,0 +1,13 @@
+# Participant data — never commit
+data/
+
+# Experiment studies — drop folders in manually, don't track in git
+studies/
+
+# Scratch/debug files
+check_fields.js
+dbg.js
+test_experiment.js
+
+# Node
+node_modules/
